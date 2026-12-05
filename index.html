@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KSOUF — The Eclipse Set</title>
+    <meta name="description" content="KSOUF. More than clothes. The Eclipse Set, Collection 01: a heavyweight French terry hoodie and pants, designed in Tunisia.">
+    <script>
+        (() => {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            try {
+                if (sessionStorage.getItem('ksouf-intro-played') !== 'true') {
+                    document.documentElement.classList.add('has-intro');
+                }
+            } catch {
+                document.documentElement.classList.add('has-intro');
+            }
+        })();
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="intro" role="presentation">
+        <button class="intro-skip" type="button" aria-label="Skip intro">Skip</button>
+        <div class="intro-lockup">
+            <svg class="intro-star" aria-hidden="true"><use href="#star"/></svg>
+            <span class="intro-wordmark">KSOUF</span>
+            <span class="intro-tagline">More than clothes.</span>
+            <p class="intro-quote">“Legends don't follow the light. They become it.”</p>
+        </div>
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cosmos-stars" aria-hidden="true">
+        <svg class="cosmos-star s1"><use href="#star"/></svg>
+        <svg class="cosmos-star s2"><use href="#star"/></svg>
+        <svg class="cosmos-star s3"><use href="#star"/></svg>
+        <svg class="cosmos-star s4"><use href="#star"/></svg>
+        <svg class="cosmos-star s5"><use href="#star"/></svg>
+        <svg class="cosmos-star s6"><use href="#star"/></svg>
+        <svg class="cosmos-star s7"><use href="#star"/></svg>
+        <svg class="cosmos-star s8"><use href="#star"/></svg>
+        <svg class="cosmos-star s9"><use href="#star"/></svg>
+        <svg class="cosmos-star s10"><use href="#star"/></svg>
+        <svg class="cosmos-star s11"><use href="#star"/></svg>
+        <svg class="cosmos-star s12"><use href="#star"/></svg>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 100 100"><polygon points="50,0 56,44 100,50 56,56 50,100 44,56 0,50 44,44"/><circle cx="50" cy="50" r="7" fill="#000"/></symbol>
+</svg>
+
+    <header class="top">
+        <a class="mark" href="#top" aria-label="KSOUF home"><svg class="star"><use href="#star"/></svg><span>KSOUF</span></a>
+        <nav aria-label="Main">
+            <a href="#set">Collection</a>
+            <a href="#details">Details</a>
+            <a href="#sizes">Fit</a>
+            <a class="nav-cta" href="#join">Access <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow"><span></span> Collection 001 / Tunisia</p>
+                <h1><span>The</span> Eclipse Set</h1>
+                <p class="hero-copy">A silhouette made for the in-between.<br>Heavyweight form. Quiet presence.</p>
+                <a class="btn hero-btn" href="#set"><span>Enter collection</span><b>↘</b></a>
+            </div>
+            <div class="eclipse" role="img" aria-label="A black eclipse over a pale moon">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="moon"></div>
+                <div class="disc"></div>
+                <svg class="eclipse-star"><use href="#star"/></svg>
+                <span class="edition">Prototype<br><strong>001</strong></span>
+            </div>
+        </section>
+
+        <div class="ticker" aria-label="Collection statement">
+            <div>MORE THAN CLOTHES <svg class="star"><use href="#star"/></svg> DESIGNED IN TUNISIA <svg class="star"><use href="#star"/></svg> COLLECTION 001 <svg class="star"><use href="#star"/></svg> MORE THAN CLOTHES <svg class="star"><use href="#star"/></svg> DESIGNED IN TUNISIA <svg class="star"><use href="#star"/></svg></div>
+        </div>
+
+        <section id="set" class="set">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> The uniform</p>
+                <h2>One set.<br><i>Zero noise.</i></h2>
+            </div>
+            <div class="collection-grid" aria-label="KSOUF collection drops">
+                <article class="collection-card featured">
+                    <div class="collection-art">
+                        <img src="female-collection.png" alt="KSOUF Eclipse set designed for both" loading="lazy">
+                        <span class="collection-index">01 / Both</span>
+                    </div>
+                    <div class="collection-info">
+                        <p class="eyebrow">Form 001 / Unisex</p>
+                        <h3>The Eclipse Set</h3>
+                        <p>The complete KSOUF uniform, cut for every body and every presence.</p>
+                        <fieldset class="color-options" aria-label="Unisex Eclipse color">
+                            <legend>Color</legend>
+                            <label><input type="radio" name="unisex-color" value="Cream" checked><span class="swatch cream" title="Cream"></span></label>
+                            <label><input type="radio" name="unisex-color" value="Grey"><span class="swatch grey" title="Grey"></span></label>
+                            <label><input type="radio" name="unisex-color" value="Black"><span class="swatch black" title="Black"></span></label>
+                        </fieldset>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <div class="collection-art">
+                        <img src="male-collection.png" alt="Female Eclipse set" loading="lazy">
+                        <span class="collection-index">02 / Female</span>
+                    </div>
+                    <div class="collection-info">
+                        <p class="eyebrow">Form 002 / Female</p>
+                        <h3>Female Eclipse</h3>
+                        <p>Soft proportions, sculpted volume, and an uncompromising silhouette.</p>
+                        <fieldset class="color-options" aria-label="Female Eclipse color">
+                            <legend>Color</legend>
+                            <label><input type="radio" name="female-color" value="Grey" checked><span class="swatch grey" title="Grey"></span></label>
+                            <label><input type="radio" name="female-color" value="Black"><span class="swatch black" title="Black"></span></label>
+                            <label><input type="radio" name="female-color" value="Cream"><span class="swatch cream" title="Cream"></span></label>
+                        </fieldset>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <div class="collection-art">
+                        <img src="eclipse-collection.png" alt="Male Eclipse set" loading="lazy">
+                        <span class="collection-index">03 / Male</span>
+                    </div>
+                    <div class="collection-info">
+                        <p class="eyebrow">Form 003 / Male</p>
+                        <h3>Male Eclipse</h3>
+                        <p>Wide-leg structure, heavy panels, and a cold architectural presence.</p>
+                        <fieldset class="color-options" aria-label="Male Eclipse color">
+                            <legend>Color</legend>
+                            <label><input type="radio" name="male-color" value="Black" checked><span class="swatch black" title="Black"></span></label>
+                            <label><input type="radio" name="male-color" value="Grey"><span class="swatch grey" title="Grey"></span></label>
+                            <label><input type="radio" name="male-color" value="Cream"><span class="swatch cream" title="Cream"></span></label>
+                        </fieldset>
+                    </div>
+                </article>
+            </div>
+            <div class="set-grid">
+                <figure class="look">
+                    <img src="lookbook.png" alt="Models wearing the Eclipse hoodie and wide pants" loading="lazy">
+                    <figcaption><span>01</span> Eclipse / complete silhouette</figcaption>
+                </figure>
+                <div class="products">
+                    <article class="product" data-name="Eclipse hoodie">
+                        <h3>Eclipse hoodie</h3>
+                        <p>High collar, metal half-zip, oversized and slightly cropped. Embroidered star on the chest and back.</p>
+                        <p class="price">Price to be set</p>
+                        <fieldset>
+                            <legend>Size</legend>
+                            <label><input type="radio" name="hoodie" value="S"><span>S</span></label>
+                            <label><input type="radio" name="hoodie" value="M" checked><span>M</span></label>
+                            <label><input type="radio" name="hoodie" value="L"><span>L</span></label>
+                            <label><input type="radio" name="hoodie" value="XL"><span>XL</span></label>
+                        </fieldset>
+                        <label class="customer-email" for="hoodie-email">Your email</label>
+                        <input class="customer-email-input" id="hoodie-email" type="email" required placeholder="you@example.com" autocomplete="email">
+                        <button class="btn reserve" type="button">Reserve hoodie</button>
+                    </article>
+                    <article class="product" data-name="Eclipse pants">
+                        <h3>Eclipse pants</h3>
+                        <p>Extra-wide leg with a stacked hem, elastic waistband with hidden drawcord, and a back cargo pocket.</p>
+                        <p class="price">Price to be set</p>
+                        <fieldset>
+                            <legend>Size</legend>
+                            <label><input type="radio" name="pants" value="S"><span>S</span></label>
+                            <label><input type="radio" name="pants" value="M" checked><span>M</span></label>
+                            <label><input type="radio" name="pants" value="L"><span>L</span></label>
+                            <label><input type="radio" name="pants" value="XL"><span>XL</span></label>
+                        </fieldset>
+                        <label class="customer-email" for="pants-email">Your email</label>
+                        <input class="customer-email-input" id="pants-email" type="email" required placeholder="you@example.com" autocomplete="email">
+                        <button class="btn reserve" type="button">Reserve pants</button>
+                    </article>
+                    <p id="status" role="status" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="details" class="details">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> Construction</p>
+                <h2>Built beyond<br><i>the season.</i></h2>
+            </div>
+            <dl>
+                <div><dt>Fabric</dt>
+                    <dd>Cotton-rich French terry, 320–380 GSM. Smooth outside, looped inside.</dd>
+                </div>
+                <div><dt>Fit</dt>
+                    <dd>Hoodie oversized and slightly cropped. Pants extra-wide.</dd>
+                </div>
+                <div><dt>Colour</dt>
+                    <dd>Black body with charcoal curved panels, cut from the same fabric in a lighter tone.</dd>
+                </div>
+                <div><dt>Trims</dt>
+                    <dd>Premium metal half-zip, metal-tipped drawcord, woven side-seam label.</dd>
+                </div>
+                <div><dt>Made</dt>
+                    <dd>Designed in Tunisia. Prototype 001.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section id="sizes" class="sizes">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> Size M</p>
+                <h2>Find your<br><i>proportion.</i></h2>
+            </div>
+            <p class="note">Sample measurements in cm. We will confirm them on the fit model before production.</p>
+            <div class="tables">
+                <table>
+                    <caption>Hoodie</caption>
+                    <tr>
+                        <th scope="row">Chest (half)</th>
+                        <td>64</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Length</th>
+                        <td>62</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Shoulder</th>
+                        <td>58</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sleeve</th>
+                        <td>56</td>
+                    </tr>
+                </table>
+                <table>
+                    <caption>Pants</caption>
+                    <tr>
+                        <th scope="row">Waist (relaxed / stretched)</th>
+                        <td>72 / 100</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Hip</th>
+                        <td>112</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Length</th>
+                        <td>108</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Leg opening</th>
+                        <td>62</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section id="join" class="join">
+            <svg class="join-star"><use href="#star"/></svg>
+            <p class="eyebrow">Private access</p>
+            <h2>Be there when<br><i>it eclipses.</i></h2>
+            <p>Join the first release list for Collection 001.</p>
+            <form id="join-form">
+                <label for="email">Email address</label>
+                <input id="email" type="email" required placeholder="you@example.com" autocomplete="email">
+                <button class="btn" type="submit">Join the list</button>
+            </form>
+            <p id="join-status" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <span class="mark"><svg class="star"><use href="#star"/></svg><span>KSOUF</span></span>
+        <span>More than clothes.</span>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>
